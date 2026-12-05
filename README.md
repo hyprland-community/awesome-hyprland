@@ -283,6 +283,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 #### Clipboard Managers
 
+- [belphegor](https://github.com/labi-le/belphegor) ![go][go] (Clipboard sync between machines over an encrypted peer-to-peer link)
 - [clipman](https://github.com/chmouel/clipman) ![go][go] (A simple clipboard manager for Wayland)
 - [cliphist](https://github.com/sentriz/cliphist) ![go][go] (Wayland clipboard manager)
 - [clipvault](https://github.com/Rolv-Apneseth/clipvault) ![rust][rs] (Clipboard manager for Wayland)
