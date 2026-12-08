@@ -198,6 +198,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 - [waycorner](https://github.com/AndreasBackx/waycorner) ![rust][rs] (Hot corners for Wayland)
 - [Monique](https://github.com/ToRvaLDz/monique) ![python][py] (Graphical monitor configurator for Hyprland and Sway with drag-and-drop layout, profiles, and hotplug daemon)
 - [nwg-displays](https://github.com/nwg-piotr/nwg-displays) ![python][py] (Provides an intuitive GUI to manage multiple monitors)
+- [Beam](https://github.com/eyadsibai/beam-tv) ![python][py] (Adds a TV as a wireless 4K@60 Hyprland monitor with its own workspaces through Sunshine and Moonlight, and controls LG, Samsung and Android TVs from the terminal or bar)
 
 ### Workspace
 
