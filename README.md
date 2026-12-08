@@ -290,6 +290,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 #### Time Tracker
 
 - [Niri Screen Time](https://github.com/probeldev/niri-screen-time) ![go][go] (A utility that collects information about how much time you spend in each application.)
+- [Toki](https://github.com/Ciatel-Arlanta/Toki) ![rust][rs] (Local-first screen-time tracker. Reads the focused window over Hyprland's IPC and keeps everything in a local SQLite file.)
 
 ##### Display Managers
 
