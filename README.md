@@ -236,6 +236,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 - [wf-recorder](https://github.com/ammen99/wf-recorder) ![c++][cpp] (Simple screenrecorder, like grim but records video)
 - [wl-screenrec](https://github.com/russelltg/wl-screenrec) ![rust][rs] (Simple and efficient screenrecorder for AMD and Intel GPUs)
+- [tapebox](https://github.com/comus3/tapebox) ![c][c] (Records mic and call audio with local transcription, keybind toggle and waybar module)
 
 #### Annotation
 
