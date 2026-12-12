@@ -221,6 +221,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 - [Hyprshot](https://github.com/Gustash/Hyprshot) ![shell][sh] (Another grimshot-like tool to make things easier)
 - [satty](https://github.com/gabm/satty) ![rust][rs] (A screenshot annotation tool inspired by Swappy and Flameshot)
 - [swappy](https://github.com/jtheoof/swappy) ![c][c] (A Wayland native snapshot editing tool, inspired by Snappy on macOS)
+- [freeze-shot](https://github.com/axxapy/freeze-shot) ![rust][rs] (Freezes the desktop so you can click a window or drag a region to capture a screenshot)
 
 #### Raw Tools
 
@@ -236,6 +237,10 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 - [wf-recorder](https://github.com/ammen99/wf-recorder) ![c++][cpp] (Simple screenrecorder, like grim but records video)
 - [wl-screenrec](https://github.com/russelltg/wl-screenrec) ![rust][rs] (Simple and efficient screenrecorder for AMD and Intel GPUs)
+
+#### Screen sharing
+
+- [hypr-share-picker](https://github.com/axxapy/hypr-share-picker) ![rust][rs] (Live overlay for selecting a window, region or display to share through [xdg-desktop-portal-hyprland](https://github.com/hyprwm/xdg-desktop-portal-hyprland))
 
 #### Annotation
 
