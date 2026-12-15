@@ -145,6 +145,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 #### Misc
 
 - [Ianny](https://github.com/zefr0x/ianny) ![rust][rs] (Periodically informs user to take breaks by keeping track of usage patterns)
+- [AnimaLinux](https://github.com/Sergi122/AnimalinuxApp) ![python][py] (Pixel art desktop pets that walk on your windows and react to typing, with a built-in sprite editor)
 - [sysauth](https://github.com/System64fumo/sysauth) ![c++][cpp] (Simple authentication popup)
 - [syspower](https://github.com/System64fumo/syspower) ![c++][cpp] (Simple power menu/shutdown screen)
 - [easyeffects](https://github.com/wwmm/easyeffects) ![c++][cpp] (Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications)
