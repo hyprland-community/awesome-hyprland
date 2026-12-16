@@ -239,6 +239,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 
 #### Annotation
 
+- [Freefall](https://github.com/colonelpanic8/freefall) ![rust][rs] (Unofficial OpenAI Skydive client with click-through annotations and voice control using described Hyprland keybinds)
 - [hyprmarker](https://github.com/devmobasa/hyprmarker) ![rust][rs] (ZoomIt-inspired annotation and screenshot tool with drawing, shapes, text, and whiteboard modes)
 - [swappy](https://github.com/jtheoof/swappy) ![c][c] (Annotation gui made in gtk)
 
