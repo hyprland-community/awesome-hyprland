@@ -251,6 +251,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 - [hyprland-per-window-layout](https://github.com/coffebar/hyprland-per-window-layout) ![rust][rs] (Per window keyboard layout, zero-configuration, just works out of the box)
 - [hyprland-per-window-layout](https://github.com/MahouShoujoMivutilde/hyprland-per-window-layout) ![shell][sh] (Script to maintain per window keyboard layout) (language)
 - [Keymapper](https://github.com/houmain/keymapper) ![c++][cpp] (A cross-platform context-aware key remapper)
+- [Kureksistant](https://github.com/nodaysidle/kureksistant) ![python][py] (Headless voice assistant daemon for Hyprland: middle-click to talk, 28 tools, append-only memory ledger)
 
 #### On-screen Keyboards
 
