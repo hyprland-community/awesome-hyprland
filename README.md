@@ -209,6 +209,7 @@ These technically aren't hyprland plugins, but extend hyprland functionality usi
 - [hypr-ws-switcher](https://github.com/jasper-at-windswept/hypr-ws-switcher) ![shell][sh] (A script to switch workspaces based on the active screen, like awesomewm)
 - ~~[hypract](https://github.com/hyprland-community/hypract) ![rust][rs] (Adds KDE plasma like activities to Hyprland )~~ (Deprecated, use hyprkool instead)
 - [hyprnavi](https://github.com/ckaznable/hyprnavi) ![rust][rs] (Simple horizontal navigation feature for hyprland)
+- [hyprcube](https://git.death916.xyz/death916/hyprcube) (Compiz-style 3D transparent desktop cube overlay built with Quickshell and Qt Quick 3D — [Website](https://hyprcube.death916.xyz))
 
 ### Screenshotting
 
