@@ -31,8 +31,8 @@ Awesome list for Hyprland, that includes useful tools and libraries that either 
 - [hyprconf-gen](https://github.com/ufuayk/hyprconf-gen) ![javascript][js] (Lightweight Website for managing Hyprland configs)
 - [Uniconf](https://github.com/dsksnkz/uniconf) ![javascript][js] (Manages hyprland configs in a website)
 - [hyprSettings](https://github.com/acropolis914/hyprsettings) ![typescript][ts] (Hyprland.conf UI manager settings)
-
 - [Ryoku Control Center](https://github.com/Inomiddinov/ryoku-control-center) ![rust][rs] ![typescript][ts] (GUI for adjusting gaps, borders and animations in classic hyprland.conf files on Arch Linux and CachyOS)
+
 
 ## Plugins
 
